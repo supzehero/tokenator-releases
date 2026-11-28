@@ -1,5 +1,5 @@
 {
-  "version": "0.6.0",
-  "url": "https://github.com/supzehero/tokenator-releases/releases/download/v0.6.0/Tokenator-0.6.0.dmg",
-  "notes": "First-launch setup, new icon, Grok bots 7D/1D, cleaner agent page, BUDGET line, forecast accuracy check"
+  "version": "0.7.0",
+  "url": "https://github.com/supzehero/tokenator-releases/releases/download/v0.7.0/Tokenator-0.7.0.dmg",
+  "notes": "Settings window: agents, colours, privacy controls, update check"
 }
