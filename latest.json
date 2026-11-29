@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
-  "url": "https://github.com/supzehero/tokenator-releases/releases/download/v0.7.0/Tokenator-0.7.0.dmg",
-  "notes": "Settings window: agents, colours, privacy controls, update check"
+  "version": "1.0.0",
+  "url": "https://github.com/supzehero/tokenator-releases/releases/download/v1.0.0/Tokenator-1.0.0.dmg",
+  "notes": "Tokenator 1.0: signed by Apple, updates itself, agent icons in the panel."
 }
