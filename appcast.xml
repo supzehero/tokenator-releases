@@ -3,13 +3,13 @@
   <channel>
     <title>Tokenator</title>
     <item>
-      <title>Tokenator 1.0.0</title>
-      <sparkle:version>1.0.0</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>Tokenator 1.0.1</title>
+      <sparkle:version>1.0.1</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Tokenator 1.0: signed by Apple, updates itself, agent icons in the panel.</p>]]></description>
-      <pubDate>Sun, 29 Nov 2026 21:35:20 +0200</pubDate>
-      <enclosure url="https://github.com/supzehero/tokenator-releases/releases/download/v1.0.0/Tokenator-1.0.0.dmg" type="application/octet-stream" sparkle:edSignature="ZHqlSR4f4O0JRV/dt1/1tKTvM7n3Axh7qgpMWBEP1kOijvSmv8h+ei73zY5VT2WJFeB6vIXB80iUyzQhhnm1DQ==" length="4878842"/>
+      <description><![CDATA[<p>Tokenator 1.0.1: calmer Grok Bot forecast, a recharge bar when a limit runs out, a clearer weekly chart, feedback in settings.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 19:36:43 +0200</pubDate>
+      <enclosure url="https://github.com/supzehero/tokenator-releases/releases/download/v1.0.1/Tokenator-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="hOvvtbGiP10sObsW6eTPFI/xJnEszKPSUu1DMB9+cgwv8MQP/AeUo08wxlFBLmmnajimUA3eCT5/0G3DZbNzBA==" length="4833063"/>
     </item>
   </channel>
 </rss>
