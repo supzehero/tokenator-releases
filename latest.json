@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/supzehero/tokenator-releases/releases/download/v1.0.1/Tokenator-1.0.1.dmg",
-  "notes": "Tokenator 1.0.1: calmer Grok Bot forecast, a recharge bar when a limit runs out, a clearer weekly chart, feedback in settings."
+  "version": "1.0.2",
+  "url": "https://github.com/supzehero/tokenator-releases/releases/download/v1.0.2/Tokenator-1.0.2.dmg",
+  "notes": "Tokenator 1.0.2: update windows follow the app's language, and a copy opened from the disk image offers to move itself to Applications so it can update."
 }
