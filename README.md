@@ -1,15 +1,9 @@
 # Tokenator — downloads
 
-Tokenator is a macOS menu bar app that shows your limits and usage for
-Claude Code, Codex and Grok Bot.
+Tokenator is a macOS menu bar app that shows your limits and usage for Claude Code, Codex and Grok Bot.
 
-This repository only holds the installers. Get the latest one from
-[Releases](../../releases/latest), open the DMG and follow
-"How to open · Як відкрити.txt" inside.
+- Website: [tokenator.net](https://tokenator.net)
+- Download: the latest DMG in [Releases](https://github.com/supzehero/tokenator-releases/releases/latest). Open it and drag Tokenator into Applications. It is signed and notarized by Apple, so it opens without extra steps.
+- Updates: Tokenator 1.0 and later updates itself. `appcast.xml` is its update feed; `latest.json` is the feed for older 0.x copies.
 
-`latest.json` tells installed copies of Tokenator that a new version is out.
-
----
-
-Tokenator — ліміти й використання Claude Code, Codex і Grok Bot у верхньому барі macOS.
-Останній інсталятор — у [Releases](../../releases/latest); інструкція всередині DMG.
+This repository only holds the installers and the update feed.
