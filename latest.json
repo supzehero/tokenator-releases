@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/supzehero/tokenator-releases/releases/download/v1.0.2/Tokenator-1.0.2.dmg",
-  "notes": "Tokenator 1.0.2: update windows follow the app's language, and a copy opened from the disk image offers to move itself to Applications so it can update."
+  "version": "1.0.3",
+  "url": "https://github.com/supzehero/tokenator-releases/releases/download/v1.0.3/Tokenator-1.0.3.dmg",
+  "notes": "Tokenator 1.0.3: English throughout, including the update window. If your Mac account can't change this copy, Tokenator now says so and shows how to reinstall. Update checks go through tokenator.net, with GitHub as a backup. A new chart note tells you when the forecast will start, and forecast stats are more accurate."
 }
