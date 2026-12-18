@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/supzehero/tokenator-releases/releases/download/v1.0.3/Tokenator-1.0.3.dmg",
-  "notes": "Tokenator 1.0.3: English throughout, including the update window. If your Mac account can't change this copy, Tokenator now says so and shows how to reinstall. Update checks go through tokenator.net, with GitHub as a backup. A new chart note tells you when the forecast will start, and forecast stats are more accurate."
+  "version": "1.0.4",
+  "url": "https://github.com/supzehero/tokenator-releases/releases/download/v1.0.4/Tokenator-1.0.4.dmg",
+  "notes": "Work and personal accounts side by side, each on its own agent. Fewer false \"you'll run out\" alarms early in a 5-hour window. A clear note when a sign-in stops working or the numbers are old. Weekly-only Codex plans shown correctly."
 }
